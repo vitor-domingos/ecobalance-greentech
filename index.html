@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoBalance | Tecnologia Sustentável</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">EcoBalance 🍃</div>
+        <nav>
+            <a href="#calculadora">Calculadora</a>
+            <a href="#solucoes">Soluções</a>
+            <a href="#sobre">Sobre</a>
+            <button class="btn-eco">Faça sua Parte</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Tecnologia a Serviço do Planeta</h1>
+            <p>Monitore sua pegada de carbono e descubra como a tecnologia pode transformar seus hábitos em ações sustentáveis para o futuro.</p>
+            <a href="#calculadora" class="btn-primary">Calcular Impacto</a>
+        </section>
+
+        <!-- Calculadora Interativa (Destaque Técnico) -->
+        <section id="calculadora" class="calculator-section">
+            <h2>Calculadora de Impacto Ambiental</h2>
+            <div class="calc-container">
+                <div class="input-group">
+                    <label>Transporte mensal (km):</label>
+                    <input type="number" id="kmInput" placeholder="Ex: 500">
+                </div>
+                <div class="input-group">
+                    <label>Consumo de Energia (kWh):</label>
+                    <input type="number" id="energyInput" placeholder="Ex: 150">
+                </div>
+                <button onclick="calculateImpact()" class="btn-calc">Gerar Relatório</button>
+                
+                <div id="result-box" class="result-box hidden">
+                    <h3>Seu Impacto Estimado:</h3>
+                    <p id="impact-value">0 kg de CO2/mês</p>
+                    <span id="impact-msg"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Soluções GreenTech -->
+        <section id="solucoes" class="solutions">
+            <div class="card">
+                <div class="icon"><img src="./images/print - energia limpa - landing page - ecobalance.png" alt="Ícone de Energia Limpa"></div>
+                <h3>Energia Limpa</h3>
+                <p>Integração de sistemas solares inteligentes para máxima eficiência energética.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><img src="./images/print - gestao de residuos - landing page - ecobalance.png" alt="Icone de Gestão de Residuos"></div>
+                <h3>Gestão de Resíduos</h3>
+                <p>Algoritmos de logística reversa para otimizar a reciclagem urbana.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><img src="./images/print - reflorestamento - landing page - ecobalance.png" alt="Icone de Reflorestamento"></div>
+                <h3>Reflorestamento</h3>
+                <p>Monitoramento via satélite de áreas em processo de recuperação ambiental.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>EcoBalance - GreenTech & Sustentabilidade Digital</p>
+        <p class="credits">Projeto de Extensão: COMPEAD 2024.2 | Desenvolvido por <strong>Vitor Domingos Martins</strong></p>
+    </footer>
+
+    <script src="./js/index.js"></script>
+</body>
+</html>
